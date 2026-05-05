@@ -1,2 +1,0 @@
-# Infant-cry-interpretation-system-PARENTESE-
- Developed a machine learning-based system to detect and classify infant crying sounds from audio input.Extracted audio features using signal processing techniques &amp;trained a model to distinguish infant cries from background noise.The system helps in timely identification of infant distress,supporting caregivers in monitoring infant health &amp;safety.
